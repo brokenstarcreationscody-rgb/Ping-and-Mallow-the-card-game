@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Ping & Mallow: Spirit-Bound Duels",
+  "short_name": "P&M Duels",
+  "description": "A card battle game set in the world of Ping & Mallow: Spirit-Bound Odyssey. Bind monsters, build decks and win the eight Warden's Marks.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1d2b33",
+  "theme_color": "#1d2b33",
+  "lang": "en",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
