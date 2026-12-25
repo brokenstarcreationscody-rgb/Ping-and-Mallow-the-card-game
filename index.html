@@ -327,7 +327,7 @@ M('mini_02', 'Mire Behemoth', 'ooze', 'r', 7, 6, 7, 'guard', { out: [['summon', 
 M('boss_03', 'Vesper’s Hexlord', 'spirit', 'l', 6, 5, 5, '', { in: [['bind', 'foeBind']] }, '“Salt is only a sentence somebody forgot to finish.”', { boss: true });
 M('boss_04', 'Reliquary Sovereign', 'bone', 'l', 7, 5, 7, 'guard shroud', null, '“Tell the one who comes after me: it was a good watch.”', { boss: true });
 M('boss_01', 'Elder Mycelium', 'ooze', 'l', 7, 5, 7, '', { end: [['summon', 'me', 't_sporeling', 1]] }, '“The roots remember every footstep. Stay a while. Everyone does.”', { boss: true });
-M('boss_02', 'Tidebreaker Kracken', 'ooze', 'l', 8, 7, 8, '', { in: [['weaken', 'allFoes', 2]] }, '“The tide takes what the lamps cannot hold.”', { boss: true });
+M('boss_02', 'Tidebreaker Kraken', 'ooze', 'l', 8, 7, 8, '', { in: [['weaken', 'allFoes', 2]] }, '“The tide takes what the lamps cannot hold.”', { boss: true });
 M('boss_06', 'Rimewake Wraith', 'spirit', 'l', 7, 5, 6, '', { in: [['stun', 'foeMon']], end: [['stun', 'randFoeMon']] }, '“One by one the lamps go quiet. I only help them rest.”', { boss: true });
 M('boss_07', 'Mirefen Broodmother', 'venom', 'l', 7, 4, 6, '', { in: [['summon', 'me', 't_broodling', 3]] }, '“I named them all. Every one.”', { boss: true });
 M('boss_05', 'Caldera Ironclad', 'ember', 'l', 8, 7, 7, '', { in: [['dmg', 'anyFoe', 4]] }, '“The mountain’s heartbeat is mine now.”', { boss: true });
@@ -731,7 +731,7 @@ const FOES = [
     power: P('Spore Call', 2, ['summon', 'me', 't_sporeling', 1]),
     deck: 'mon_02 mon_14 mon_24 mon_33 mon_16 mon_32 capkin mon_27 gourdwood sun_ash_incense mon_20 mon_15 venom_flask mon_22 scent_lure! boss_01!',
     say: '“The caps hum. The roots remember every footstep. Stay a while. Everyone does.”', win: '“Then I may rest. Take the Crown. It’s the oldest thing I own.”', lose: '“Everyone does.”' },
-  { id: 'kracken', name: 'Tidebreaker Kracken', art: 'boss_02', type: 'boss', place: 'Suncrest Shore', x: 34.1, y: 53.5, bg: 'kracken', flame: 25, skill: .8, prize: 'boss_02',
+  { id: 'kracken', name: 'Tidebreaker Kraken', art: 'boss_02', type: 'boss', place: 'Suncrest Shore', x: 34.1, y: 53.5, bg: 'kracken', flame: 25, skill: .8, prize: 'boss_02',
     power: P('Undertow', 2, ['weaken', 'foeMon', 1], ['dmg', 'opp', 1]),
     deck: 'mon_14 mon_02 mon_33 mon_24 mon_16 mon_04 mon_37 mon_19 mon_17 gloom_smoke_pellet hexbreaker_powder mon_23 mon_28 mini_04! mini_02! scent_lure! boss_02!',
     say: '“The tide takes what the lamps cannot hold. Come closer. It is colder under the pier.”', win: 'The bright harbor lit up green and gold as every lantern on the boardwalk flared.', lose: '“Come closer.”' },
